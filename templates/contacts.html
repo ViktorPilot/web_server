@@ -22,16 +22,16 @@
             <div class="p-3 mb-0 bg-dark text-white" style="height: 505px">
                 <ul class="nav nav-pills nav-fill flex-column">
                     <li class="nav-item">
-                        <a class="nav-link text-start text-white" href="#">Главная</a>
+                        <a class="nav-link text-start text-white" href="/">Главная</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link text-start text-white" aria-current="page" href="#">Категории</a>
+                        <a class="nav-link text-start text-white" aria-current="page" href="/">Категории</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link text-start text-white" href="#">Заказы</a>
+                        <a class="nav-link text-start text-white" href="/">Заказы</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link text-start active text-white" href="#" aria-current="page">Контакты</a>
+                        <a class="nav-link text-start active text-white" href="/" aria-current="page">Контакты</a>
                     </li>
                 </ul>
             </div>
@@ -42,22 +42,22 @@
                 <div class="col-4 px-5 mx-5 my-2 py-2">
                     <div class="card">
                         <div class="card-body">
-                            <form class="row g-3 needs-validation text-start" novalidate>
+                            <form class="row g-3 needs-validation text-start" method="POST"
+                                  action="http://localhost:8080/" novalidate>
                                 <div class="col-md-4 w-100 mt-1">
                                     <label for="validationCustom01" class="form-label">Имя</label>
                                     <input type="text" class="form-control" id="validationCustom01" value=""
-                                           required>
+                                           required name="username">
                                     <div class="valid-feedback">
                                         Looks good!
                                     </div>
                                 </div>
-
                                 <div class="col-md-4 w-100 mt-1">
                                     <label for="validationCustomUsername" class="form-label">Почта</label>
                                     <div class="input-group has-validation">
                                         <span class="input-group-text" id="inputGroupPrepend">@</span>
                                         <input type="text" class="form-control" id="validationCustomUsername"
-                                               aria-describedby="inputGroupPrepend" required>
+                                               aria-describedby="inputGroupPrepend" required name="email">
                                         <div class="invalid-feedback">
                                             Please choose a username.
                                         </div>
@@ -65,18 +65,16 @@
                                 </div>
                                 <div class="mb-2 mt-1">
                                     <label for="exampleFormControlTextarea1" class="form-label">Сообщение</label>
-                                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"
+                                              name="text"></textarea>
                                 </div>
-
                                 <div class="col-12 mt-1">
                                     <button class="btn btn-primary" type="submit">Отправить</button>
                                 </div>
                             </form>
                         </div>
                     </div>
-
                 </div>
-
                 <div class="col-6 px-5 text-start">
                     <h4>Наши контакты</h4>
                     <p class="h6">Right now, I am studying Business Administration and Management program at the faculty
@@ -105,14 +103,13 @@
                     Пользователь
                 </button>
                 <ul class="dropdown-menu dropdown-menu-dark">
-                    <li><a class="dropdown-item" href="#">Профиль</a></li>
-                    <li><a class="dropdown-item" href="#">Выход</a></li>
+                    <li><a class="dropdown-item" href="/">Профиль</a></li>
+                    <li><a class="dropdown-item" href="/">Выход</a></li>
                 </ul>
             </div>
         </div>
     </div>
     <div class="col-10 px-0"></div>
-</div>
 </div>
 </body>
 </html>
